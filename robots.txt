@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohamed3olwi-arch.github.io/nezamy-portfolio/sitemap.xml
