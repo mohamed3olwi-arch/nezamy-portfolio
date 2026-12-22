@@ -180,6 +180,7 @@ footer .soc a:hover{color:var(--amber2)}
 .pfeat>div{display:grid;gap:3px}
 .pfeat dt{font-size:11.5px;color:var(--muted2)}
 .pfeat dd{font-size:13px;color:#C4D0DE;line-height:1.6}
+.papp{margin-top:auto;padding-top:14px;font-size:13px;color:#C4D0DE;line-height:1.6}
 .ptable{margin-top:34px;border:1px solid var(--line);border-radius:16px;padding:22px 22px 18px;background:#0B1626}
 .ptable h3{font-size:17px;font-weight:600;margin-bottom:14px}
 .ptable table{width:100%;border-collapse:collapse;font-size:14px}
@@ -215,4 +216,5 @@ footer .soc a:hover{color:var(--amber2)}
   .cta .box{padding:32px 22px}
   footer>.in{flex-direction:column;align-items:flex-start;gap:14px}
 }
+
 
